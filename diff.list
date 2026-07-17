@@ -1,7 +1,0 @@
-cp -p  obp.v0.1/obp/arch/sun4v/niagara/reset.fth obp/obp/arch/sun4v/niagara/reset.fth
-cp -p  obp.v0.1/obp/arch/sun4v/niagara2/release/reset.symbols obp/obp/arch/sun4v/niagara2/release/reset.symbols
-cp -p  obp.v0.1/obp/arch/sun4v/niagara2/release/revlevel obp/obp/arch/sun4v/niagara2/release/revlevel
-cp -p  obp.v0.1/obp/dev/sun4v-devices/legion-disk/disk.tok obp/obp/dev/sun4v-devices/legion-disk/disk.tok
-cp -p  obp.v0.1/obp/dev/sun4v-devices/legion-disk/methods.fth obp/obp/dev/sun4v-devices/legion-disk/methods.fth
-cp -p  obp.v0.1/tools/decomp.c obp/tools/decomp.c
-cp -p  obp.v0.1/tools/fscope/Makefile obp/tools/fscope/Makefile
