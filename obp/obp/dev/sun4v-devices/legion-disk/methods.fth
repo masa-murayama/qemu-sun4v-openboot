@@ -93,8 +93,17 @@ defer release
    then
 ;
 
-: disk-read ( size raddr offset -- #bytes|errno error? ) -rot swap 3 2 h# f0 h# 80 htrap ;  
-: disk-write ( size raddr offset -- #bytes|errno error? ) -rot swap 3 2 h# f1 h# 80 htrap ;
+\ : disk-read ( size raddr offset -- #bytes|errno error? ) -rot swap 3 2 h# f0 h# 80 htrap ;  
+
+: disk-read ( size raddr offset -- #bytes|errno error? )
+   -rot swap my-unit d# 32 << or
+   3 2 h# f0 h# 80 htrap ;  
+
+\ : disk-write ( size raddr offset -- #bytes|errno error? ) -rot swap 3 2 h# f1 h# 80 htrap ;
+
+: disk-write ( size raddr offset -- #bytes|errno error? )
+   -rot swap my-unit d# 32 << or
+   3 2 h# f1 h# 80 htrap ;
 
 -1 h# 1fff - constant page#mask
 h# 2000 constant mmu-pagesize

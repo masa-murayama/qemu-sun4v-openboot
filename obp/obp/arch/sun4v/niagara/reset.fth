@@ -46,6 +46,7 @@ copyright: Use is subject to license terms.
 
 \ [define] verify-dropin-copy?
 \ [define] dropin-checksum?
+\ [define] dropin-debug?	\ does not work
 
 resident headerless
 

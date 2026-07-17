@@ -49,16 +49,16 @@ BP	= ${ROOT}/obp
 
 include ${ROOT}/default.mk
 
-CC32	= ${CC}
-CC64	= ${CC}
+CC32	= /usr/sfw/bin/gcc #${CC}
+CC64	= /usr/sfw/bin/gcc #${CC}
 LDFLAGS32 = -L ${ROOT}/lib
 LDFLAGS64 = -L ${ROOT}/lib/sparcv9
 LDFLAGS =  -lxref -lc -lcurses -lgen
 DFLAGS	= -g
 INCLUDES = -I . -I ${ROOT}/lib
 CFLAGS	= ${DFLAGS} ${LIBFLAGS} ${OFLAGS} ${INCLUDES}
-CFLAGS64 = -xarch=v9
-CFLAGS32 = 
+CFLAGS64 = -m64 # -xarch=v9
+CFLAGS32 = -m32
 MKDIR	= mkdir -p
 
 CFILES	=	fscope.c \

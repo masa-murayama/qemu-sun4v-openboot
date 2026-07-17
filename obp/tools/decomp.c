@@ -118,8 +118,8 @@ static char_type magic_header[] = { "\037\236" };    /* 1F 9E */
  * idea to initialize them to 0 at run time (when decompress()
  * begins).
  */
-static int	getcode_offset;
-static int	getcode_oldcode;
+static int	getcode_offset = 0;
+static int	getcode_oldcode = 0;
 
 /*
  * Decompress stdin to stdout.  This routine adapts to the codes in the

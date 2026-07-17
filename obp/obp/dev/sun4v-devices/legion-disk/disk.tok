@@ -50,6 +50,7 @@ Fcode-Version3
 " disk"             encode-string " name"       property
 my-space encode-int " reg"        property
 1 encode-int " interrupts" property
+6 encode-int " interrupt-priorities" property
 
 fload ${BP}/dev/sun4v-devices/legion-disk/methods.fth
 
